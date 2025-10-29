@@ -18,13 +18,13 @@ import sys
 def main():
     # === 1. Training data ===
     character_pairs = [
-        {"char1": "Astrea", "char2": "Griffy", "age_dif": 15, "shared_interests": 5,
+        {"char1": "Andrea", "char2": "Gene", "age_dif": 15, "shared_interests": 5,
          "align_1": "Hero", "align_2": "Villain", "personality_1": "Savage", "personality_2": "Aggressive"},
-        {"char1": "Astrea", "char2": "McKenzie", "age_dif": 0, "shared_interests": 3,
+        {"char1": "Renée", "char2": "Gwen", "age_dif": 0, "shared_interests": 3,
          "align_1": "Hero", "align_2": "Hero", "personality_1": "Savage", "personality_2": "Optimistic"},
-        {"char1": "Astrea", "char2": "Tyrone", "age_dif": 6, "shared_interests": 2,
+        {"char1": "Abdullah", "char2": "Jamal", "age_dif": 6, "shared_interests": 2,
          "align_1": "Hero", "align_2": "Villain", "personality_1": "Savage", "personality_2": "Bad Boy"},
-        {"char1": "Astrea", "char2": "Elliot", "age_dif": 4, "shared_interests": 2,
+        {"char1": "Ken", "char2": "Jenny", "age_dif": 4, "shared_interests": 2,
          "align_1": "Hero", "align_2": "Hero", "personality_1": "Savage", "personality_2": "Nice"},
     ]
     scores = [0.95, 0.8, 0.85, 0.82]
