@@ -112,19 +112,29 @@ A DecisionTreeRegressor model predicts a score between 0 and 1.
 
 The result animates in the UI with a glow effect and a friendly message.
 
-🚀 Future Ideas
-🤖 Use a neural net for more complex relationship patterns
+## 🚀 Future Ideas
 
-🧬 Import/export compatibility data
+| 💡 Idea | Description |
+|----------|--------------|
+| 🤖 **Neural Network Model** | Replace the decision tree with a small neural net for deeper relationship reasoning. |
+| 🧬 **Data Import & Export** | Save and load compatibility data so users can revisit past results. |
+| 🎭 **Character Presets** | Include built-in characters or random pair generators for quick tests. |
+| 💾 **History Tracking** | Store and display your last compatibility checks inside the app. |
+| 🎨 **Visual Enhancements** | Add icons, gradients, and animated transitions for a smoother user experience. |
 
-🎭 Add character presets and random pairing generator
+---
 
-💾 Store previous compatibility checks
+## 🪪 License
 
-🪪 License
-MIT License © 2025
-Made with 💜 by [Your Name]
+**MIT License © 2025**  
+Made with 💜 by *AyoubCh*  
 
-🌟 Fun Tip
-Try comparing yourself to your favorite anime, game, or movie character —
-the results might surprise you 😏
+Feel free to use, modify, or share this project — just give credit!
+
+---
+
+## 🌟 Fun Tip
+
+> Try comparing yourself with your favorite **anime**, **game**, or **movie** character -  
+> you might be surprised who your *true soulmate* is 😏
+
