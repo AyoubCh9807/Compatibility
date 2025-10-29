@@ -1,0 +1,77 @@
+QWidget {
+    background-color: #1b1b2b;
+    color: #ffffff;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+/* Title */
+#titleLabel {
+    font-size: 22px;
+    font-weight: bold;
+    color: #c5c5ff;
+    margin-bottom: 10px;
+}
+
+/* Input Form */
+#formCard {
+    background-color: #24244a;
+    border: 2px solid #3b3b70;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* Input fields */
+QLineEdit {
+    background-color: #2e2e4d;
+    border: 2px solid #4b4b7b;
+    border-radius: 6px;
+    padding: 4px;
+    color: #ffffff;
+    selection-background-color: #6b6bc5;
+    selection-color: #ffffff;
+}
+
+/* Labels */
+QLabel {
+    color: #ddddff;
+    font-weight: 500;
+}
+
+/* Button */
+QPushButton {
+    background-color: #4b4b7b;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 16px;
+    color: white;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #6b6bc5;
+}
+
+QPushButton:pressed {
+    background-color: #353568;
+}
+
+/* Result area */
+#resultCard {
+    background-color: #252547;
+    border: 2px solid #4b4b7b;
+    border-radius: 14px;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+#resultLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #cfcfff;
+}
+
+#scoreLabel {
+    font-size: 14px;
+    color: #a0a0ff;
+}
